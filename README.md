@@ -119,3 +119,7 @@ This repository covers the proposed method on the GPT-2 output head. The baselin
 ## Citation
 
 The paper is under review. A citation will be added here.
+
+## License
+
+This code is released under the MIT License. See `LICENSE`.
